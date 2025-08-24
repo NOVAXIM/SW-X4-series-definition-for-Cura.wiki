@@ -38,8 +38,8 @@ All of the quality configurations used in the definition use a compromise betwee
 
 <br>
 
-## Additional information about printing with Cura
+# Additional information about printing with Cura
 
-### How to easily send GCode directly to a printer from Cura?
+### [How to easily send GCode directly to a printer from Cura?](https://github.com/NOVAXIM/SW-X4-series-definition-for-Cura/wiki/How-to-send-GCode-from-Cura-directly-to-a-SW%E2%80%90X4-printer%3F)
 
 ### How do I add thumbnails in Cura so that the printer displays it correctly?
