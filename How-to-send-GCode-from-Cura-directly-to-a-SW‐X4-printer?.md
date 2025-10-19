@@ -5,9 +5,9 @@ Once you have sliced ​​your project in Cura, you can send the GCode directly
 After installing the plugin, select the "Preferences" drop-down menu, then "Configure Cura…" and "Printers".
 <img width="920" height="707" alt="Cura-Printers" src="https://github.com/user-attachments/assets/bae3ffef-4f8f-45e5-98d5-027a47580b79" />
 
-You will have an additional button [Connect Moonraker]. Click it.
+You will have an additional [Connect Moonraker] button. Click it.
 
-A window like this will appear.<br>
+_A window like this will appear:_<br>
 <img width="920" height="707" alt="Cura-Connect_Moonraker" src="https://github.com/user-attachments/assets/f22aad1c-ab6b-45b6-9494-ce9898db8073" />
 
 Now you need to enter the URL address of your Artillery Sidewinder X4 series printer in the "Address (URL)" field and press the [Save] button.
